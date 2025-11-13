@@ -1,6 +1,6 @@
 Welcome to the MERGIF wiki!
 
-See the [README](../MERGIF?tab=readme-ov-file#minimal-embedded-remote-graphics-interface-format) file for docs. 
+See the [README](../../MERGIF?tab=readme-ov-file#minimal-embedded-remote-graphics-interface-format) file for docs. 
 
 See also:
 - https://github.com/adafruit/Adafruit_TouchScreen Current, very light weight, simple display drivers
